@@ -560,4 +560,4 @@ n — количество ключей, L — длина ключа, σ — ч�
 
 Реализовал балансировку AVL и операции над строками в Trie. Сравнил три структуры на одинаковых запросах и увидел, как порядок вставки влияет на обычное BST.
 
-[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures)
+[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures-2-course-)
