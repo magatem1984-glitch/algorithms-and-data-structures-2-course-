@@ -236,4 +236,4 @@ g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic main.cpp -o lab6
 
 Проверил базовые случаи рекурсии и сравнил три сортировки на одинаковых входах. Квадратичная оценка у трёх алгоритмов совпадает, хотя их измеренное время разное.
 
-[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures)
+[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures-2-course-)
