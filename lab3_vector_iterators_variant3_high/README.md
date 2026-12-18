@@ -378,4 +378,4 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic main.cpp -o lab3
 
 Реализовал динамический массив с правилом пяти, прямыми и обратными итераторами. Проверил глубокое копирование и передачу буфера при перемещении. Сортировка показала совместимость обратных итераторов со STL.
 
-[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures)
+[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures-2-course-)
