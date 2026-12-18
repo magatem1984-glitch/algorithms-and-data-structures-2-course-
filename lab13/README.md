@@ -400,4 +400,4 @@ g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic main.cpp -o lab13
 
 ## Репозиторий
 
-[Алгоритмы и структуры данных](https://github.com/magatem1984-glitch/algorithms-and-data-structures)
+[Алгоритмы и структуры данных](https://github.com/magatem1984-glitch/algorithms-and-data-structures-2-course-)
