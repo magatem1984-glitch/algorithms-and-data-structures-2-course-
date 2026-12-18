@@ -380,4 +380,4 @@ V=20, старт 15: совпали все 20 расстояний. Пара 15 
 
 ## Репозиторий
 
-[Алгоритмы и структуры данных](https://github.com/magatem1984-glitch/algorithms-and-data-structures)
+[Алгоритмы и структуры данных](https://github.com/magatem1984-glitch/algorithms-and-data-structures-2-course-)
