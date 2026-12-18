@@ -316,4 +316,4 @@ g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic main.cpp -o lab8
 
 Реализовал поиск первого вхождения и открытую адресацию с квадратичными пробами. Проверил дубликаты, отсутствие ключей, коллизии и удаление. Сравнил время на одном наборе запросов.
 
-[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures)
+[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures-2-course-)
