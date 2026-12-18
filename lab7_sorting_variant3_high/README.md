@@ -278,4 +278,4 @@ g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -fopenmp main.cpp -o lab7
 
 Сравнил последовательную и параллельную быструю сортировку, слияние и две версии кучи. Проверил результаты по эталону и увидел, что выигрыш от распараллеливания зависит от размера входа.
 
-[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures)
+[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures-2-course-)
