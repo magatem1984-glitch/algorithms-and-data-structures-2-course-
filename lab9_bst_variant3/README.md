@@ -365,4 +365,4 @@ dot -Tsvg after.dot -o after.svg
 
 Проверил четыре обхода, высоту дерева, поиск и удаление BST. Обратный симметричный обход позволил найти k-й наибольший ключ без предварительной сортировки.
 
-[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures)
+[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures-2-course-)
