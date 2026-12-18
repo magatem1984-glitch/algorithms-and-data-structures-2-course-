@@ -465,4 +465,4 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic main.cpp -o lab5
 
 Реализовал стек, очередь, дек и приоритетную очередь на максимальной куче. Использовал сохраняемые максимумы для запросов за O(1), реализовал перевод числа в двоичную систему и сортировку через извлечение максимума из кучи.
 
-[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures)
+[Git-репозиторий с лабораторными работами](https://github.com/magatem1984-glitch/algorithms-and-data-structures-2-course-)
