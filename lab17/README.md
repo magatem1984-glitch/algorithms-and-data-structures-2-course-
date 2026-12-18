@@ -701,4 +701,4 @@ VEHICLES 1
 
 ## Репозиторий
 
-[Алгоритмы и структуры данных](https://github.com/magatem1984-glitch/algorithms-and-data-structures)
+[Алгоритмы и структуры данных](https://github.com/magatem1984-glitch/algorithms-and-data-structures-2-course-)
